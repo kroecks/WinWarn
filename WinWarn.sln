@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36603.0 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WinWarn", "WinWarn\WinWarn.csproj", "{DC4134BA-B177-47FE-A66F-D25C2946B564}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{DC4134BA-B177-47FE-A66F-D25C2946B564}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DC4134BA-B177-47FE-A66F-D25C2946B564}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DC4134BA-B177-47FE-A66F-D25C2946B564}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DC4134BA-B177-47FE-A66F-D25C2946B564}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {2D420131-0BDB-4923-8D78-AA096D7B5080}
+	EndGlobalSection
+EndGlobal
